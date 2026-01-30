@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "584641279226",
+    "project_id": "labact-dd823",
+    "storage_bucket": "labact-dd823.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584641279226:android:b9e4d0e2c6cf01775b4543",
+        "android_client_info": {
+          "package_name": "com.example.flores_practical3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAlZgxxHeFG3boYGhXJ5g19GtSjev6_ks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
